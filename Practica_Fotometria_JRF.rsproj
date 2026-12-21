@@ -1,0 +1,63 @@
+<RealityScan version="2.2.0.119430" sceneRevision="1" sceneId="{5350059E-7B6C-4EA1-B4A9-3B3E050DC84F}">
+    <certificates>
+    </certificates>
+    <coordinates>
+        <projectCoordinates index="-1"/>
+    </coordinates>
+    <source>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1920.png" width="4284" height="5712" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1921.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1922.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1923.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1924.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1925.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1926.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1927.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1928.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1929.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1930.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1931.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1932.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1933.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1934.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1935.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1936.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1937.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1939.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1940.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1941.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1942.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1943.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1944.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1945.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1946.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1947.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1948.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1949.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1950.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1951.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1952.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1953.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1954.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1955.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1956.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1957.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1958.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1959.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1960.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1961.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1962.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1963.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1964.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1965.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1966.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1967.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1968.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1969.HEIC" width="5712" height="4284" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+        <input fileName="Fotos-20261220T195633Z-1-001\Fotos\IMG_1986.HEIC" width="4032" height="3024" wicPixelFormat="F5C7AD2D-6A8D-43DD-A7A8-A29935261AE9"/>
+    </source>
+    <entities name="entities" fileName="Practica_Fotometria_JRF\entities0.dat"/>
+    <animation fileName="Practica_Fotometria_JRF\animation0.dat"/>
+    <controlpoints fileName="Practica_Fotometria_JRF\controlpoints0.dat"/>
+    <appConfig fileName="Practica_Fotometria_JRF\appConfig0.dat" />
+</RealityScan>
