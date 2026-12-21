@@ -1,2 +1,7 @@
-# Practica6_Dispositivos_JRF
+Practica6\_Dispositivos\_JRF
+
+Juan José Regueira Fernández
+===
+
+
 
